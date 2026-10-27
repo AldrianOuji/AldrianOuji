@@ -26,6 +26,15 @@ A supervised machine learning forecasting pipeline built to ingest, audit, and p
 *   **Statistical Auditing:** Conducted an Independent Two-Sample T-Test ($p = 0.1797$) up to a calculated May 2015 data cutoff, exposing a hidden 10-year flatline zero gap in secondary tracking fields that had severely corrupted initial statistical reads.
 *   **Ensemble Modeling:** Trained a Random Forest Regressor on unlocked historical data up to May 2025, capturing non-linear market shocks to score an elite **0.9993 R² explanatory power** and a Mean Absolute Error of **£2,460.54**.
 
+### 3. 📊 [Customer Orders Analysis & Business Intelligence Dashboard](https://github.com/AldrianOuji/customer_orders_analysis)
+
+An end-to-end customer and sales analytics project that uses SQL and Power BI to transform customer and order data into actionable business insights, covering customer behavior, revenue performance, product categories, and retention patterns.
+
+- **SQL Analytics:** Developed SQL queries covering 10 analytical areas, including customer segmentation, lifetime spending, order activity, revenue by product category, geographic performance, membership tiers, repeat purchasing, and discount behavior.
+- **Customer Intelligence:** Analyzed customer spending, high-value customers, order frequency, churn, and acquisition channel performance to identify patterns relevant to customer retention and marketing strategy.
+- **Business Intelligence:** Designed Power BI dashboards presenting key performance indicators, monthly revenue trends, customer analytics, product category performance, and geographic sales comparisons.
+- **Data Modeling & Reporting:** Included a data model visualization, dashboard screenshots, a Power BI report, and a PDF dashboard export to support interactive analysis and portfolio presentation.
+- **Business Impact:** Demonstrates how SQL-driven analysis and interactive reporting can support data-informed decisions in sales, marketing, customer relationship management, and business performance monitoring.
 ---
 
 ## 🎓 Credentials & Certifications
